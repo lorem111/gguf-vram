@@ -1,0 +1,26 @@
+{
+  "name": "gguf-vram",
+  "version": "1.0.0",
+  "description": "Fast CLI calculator for local LLM / llama.cpp VRAM, KV-cache (FP16/Q8/Q4), MoE active params, and GPU offload layers.",
+  "type": "module",
+  "bin": {
+    "gguf-vram": "bin/gguf-vram.mjs"
+  },
+  "homepage": "https://www.hans.ee/tools/vram",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lorem111/gguf-vram.git"
+  },
+  "keywords": [
+    "llm",
+    "llama.cpp",
+    "gguf",
+    "vram",
+    "kv-cache",
+    "local-ai",
+    "moe",
+    "quantization"
+  ],
+  "author": "Hans K\u00e4rtner <hans@hans.ee> (https://www.hans.ee)",
+  "license": "MIT"
+}
